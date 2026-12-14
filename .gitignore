@@ -1,0 +1,9 @@
+log.txt
+image.raw
+__pycache__/
+spark_logs/
+blur_omp
+naive
+optimized
+async_blur
+naive_ms.txt
